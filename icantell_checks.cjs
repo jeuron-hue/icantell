@@ -97,6 +97,7 @@ const ALLOWED = [
   /^package\.json$/, /^package-lock\.json$/,
   /^icantell_checks\.cjs$/, /^icantell_behave\.cjs$/, /^icantell_mutate\.sh$/,
   /^README\.md$/, /^CLAUDE\.md$/, /^CHANGELOG\.md$/, /^\.gitignore$/, /^\.gitattributes$/,
+  /^\.github\/workflows\/tag-releases\.yml$/,
 ];
 
 const CDN_HOSTS = [
